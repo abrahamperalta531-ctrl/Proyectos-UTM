@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+
+  <header class="bg-white border-bottom shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-light container py-2">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="../img/PP.png" alt="Logo" width="60" class="me-2">
+        <span class="fw-bold text-primary">Acurate</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active text-primary fw-semibold" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="servicios.php">Servicio</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="admin/admin.php">Admin</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="contactos.html">Contactos</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <div class="container py-5">
+    <h2 class="text-center mb-4 text-primary">Contáctanos</h2>
+    <div class="row g-4">
+
+ 
+      <div class="col-md-5">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title mb-3">Información</h5>
+            <p><i class="bi bi-geo-alt-fill text-primary"></i> Yucatan, México</p>
+            <p><i class="bi bi-telephone-fill text-primary"></i> +52 444 123 4567</p>
+            <p><i class="bi bi-envelope-fill text-primary"></i> Acurate_7u7@empresa.com</p>
+
+            <h6 class="mt-4">Síguenos</h6>
+            <div class="d-flex gap-3 fs-4">
+              <a href="#" class="text-primary"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="text-danger"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="text-success"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+  
+      <div class="col-md-7">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body">
+            <form>
+              <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo" required>
+              </div>
+              <div class="mb-3">
+                <label for="apellidos" class="form-label">apellidos</label>
+                <input type="text" class="form-control" id="apellidos" placeholder="Tus apellidos" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Correo electrónico</label>
+                <input type="email" class="form-control" id="email" placeholder="ejemplo@correo.com" required>
+              </div>
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">Enviar mensaje</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <footer class="bg-light text-center py-3 mt-4">
+    <small>&copy; 2025 ACURATE. Todos los derechos reservados.</small>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
